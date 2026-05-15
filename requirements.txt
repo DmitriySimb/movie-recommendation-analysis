@@ -1,0 +1,7 @@
+ipykernel
+requests
+pandas
+matplotlib
+seaborn
+beautifulsoup4
+pytest
